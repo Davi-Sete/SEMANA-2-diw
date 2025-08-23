@@ -1,0 +1,17 @@
+body {
+ color: #000000;
+ font-size: 0.6cm;
+}
+    h1 {
+    color: #ff0202;
+    font-size: 0.9cm;
+    }
+    img {
+        display: block;
+        margin-left: 0.5cm;
+        margin-right: 0.5cm;
+    }
+    p {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+    }
